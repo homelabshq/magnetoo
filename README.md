@@ -12,6 +12,10 @@ find the best magnet links for your torrents on your terminal!
     <img src="https://i.pinimg.com/736x/9e/bc/5a/9ebc5a8e8c86a22030acd8456bedbb74.jpg" width="320" height="220">
 </p>
 
+## Demo
+
+[![asciicast](https://asciinema.org/a/749835.svg)](https://asciinema.org/a/749835)
+
 ## Installation:
 
 Install and run magnetoo with uv tool
